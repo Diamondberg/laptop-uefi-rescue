@@ -1,0 +1,15 @@
+__pycache__/
+*.iso
+*.img
+*.gz
+*.key
+*.host
+*.log
+*.tpm
+*.txt
+*.zip
+USB/
+*.wim
+*.efi
+*.swm
+.env*

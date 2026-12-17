@@ -1,0 +1,8 @@
+#!/bin/sh
+# Debian Live only. Files are temporary in a non-persistent session.
+dest=$(mktemp /run/laptop-uefi.XXXXXX) || exit 0
+if python3 -I /run/live/medium/diagnose.py > "$dest" 2>&1; then
+    chmod 644 "$dest"
+    mv "$dest" /run/laptop-uefi.txt
+fi
+exit 0
