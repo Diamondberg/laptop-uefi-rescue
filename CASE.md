@@ -1,6 +1,6 @@
 # Every restart went back to BIOS. How we reached the desktop
 
-[Русский](CASE.ru.md) · [Home](README.md) · [Data rescue](BACKUP.md)
+[Русский](CASE.ru.md) · [Home](README.md) · [Data rescue](BACKUP.md) · [Errors and logs](evidence/README.md)
 
 MSI Raider GE78 HX 13VH-283RU, MS-17S1 board, E17S1IMS.114 UEFI, one 2 TB Samsung NVMe SSD, Intel VMD enabled. The laptop worked before the reinstall. The order of events matters. Do not replay the partition changes on your laptop.
 
@@ -65,7 +65,7 @@ The owner revisited Secure Boot. This time it was possible to temporarily disabl
 
 ## 6. Why F3 remains a separate question
 
-Selecting our manually created Recovery entry returned **0xc000000f**, required device unavailable. Fans spun up and the laptop powered off. The reason for shutdown is unknown. Later MSI Center rebooted into its own MSI Recovery environment and displayed Making BootDisk on a 64 GB Kingston. Completion and a successful boot from the finished USB have not been confirmed.
+Selecting our manually created Recovery entry returned **0xc000000f**, required device unavailable. Fans spun up and the laptop powered off. The reason for shutdown is unknown. Later MSI Center rebooted into its own MSI Recovery environment and displayed Making BootDisk on a 64 GB Kingston. MSI Recovery reported success. We checked 475 files and all six factory image parts. A boot test from the finished USB is still pending.
 
 Hardware F3, the main BCD, MSI Center and the factory USB may use different paths. Microsoft describes bootmgfw.efi with /RecoveryBCD and a secondary store at `\EFI\Microsoft\Recovery\BCD`. That store existed in our post-failure ESP backup but lacked a configured WinRE loader. We edited the primary BCD on the new ESP. The exact MSI firmware path and presence of a working secondary store need verification. A manual entry is not equivalent to native registration.
 

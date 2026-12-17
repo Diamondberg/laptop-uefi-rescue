@@ -1,0 +1,107 @@
+event	PCR	type	PE_SHA256	detail
+1	0	0x3	-	-
+2	0	0x7	-	-
+3	0	0x8	-	-
+4	0	0x8000000a	-	-
+5	0	0x8000000a	-	-
+6	0	0x8000000a	-	-
+7	0	0x8000000a	-	-
+8	1	0x9	-	-
+9	7	0x80000001	-	-
+10	7	0x80000001	-	-
+11	7	0x80000001	-	-
+12	7	0x80000001	-	-
+13	7	0x80000001	-	-
+14	1	0x8000000b	-	-
+15	1	0x80000002	-	BootOrder
+16	1	0x80000002	-	Boot0002
+17	1	0x80000002	-	Boot0001
+18	4	0x80000007	-	Calling EFI Application from Boot Option
+19	0	0x4	-	-
+20	1	0x4	-	-
+21	2	0x4	-	-
+22	3	0x4	-	-
+23	4	0x4	-	-
+24	5	0x4	-	-
+25	6	0x4	-	-
+26	7	0x4	-	-
+27	1	0x80000007	-	Entering ROM Based Setup
+28	4	0x80000007	-	Returning from EFI Application from Boot Option
+29	1	0x80000007	-	Entering ROM Based Setup
+30	4	0x80000007	-	Returning from EFI Application from Boot Option
+31	1	0x80000007	-	Entering ROM Based Setup
+32	4	0x80000007	-	Returning from EFI Application from Boot Option
+33	1	0x80000007	-	Entering ROM Based Setup
+34	4	0x80000007	-	Returning from EFI Application from Boot Option
+35	5	0x80000006	-	-
+36	7	0x800000e0	-	-
+37	4	0x80000003	6e81a3b80021ed4b84132d032f2226256273214065c9640a152473e00bf954a0	\EFI\Microsoft\Boot\Bootmgfw.efi
+38	1	0x80000007	-	Entering ROM Based Setup
+39	4	0x80000007	-	Returning from EFI Application from Boot Option
+40	1	0x80000007	-	Entering ROM Based Setup
+41	4	0x80000007	-	Returning from EFI Application from Boot Option
+42	1	0x80000007	-	Entering ROM Based Setup
+43	4	0x80000007	-	Returning from EFI Application from Boot Option
+44	1	0x80000007	-	Entering ROM Based Setup
+45	4	0x80000007	-	Returning from EFI Application from Boot Option
+46	1	0x80000007	-	Entering ROM Based Setup
+47	4	0x80000007	-	Returning from EFI Application from Boot Option
+48	1	0x80000007	-	Entering ROM Based Setup
+49	4	0x80000007	-	Returning from EFI Application from Boot Option
+50	1	0x80000007	-	Entering ROM Based Setup
+51	4	0x80000007	-	Returning from EFI Application from Boot Option
+52	1	0x80000007	-	Entering ROM Based Setup
+53	4	0x80000007	-	Returning from EFI Application from Boot Option
+54	1	0x80000007	-	Entering ROM Based Setup
+55	4	0x80000007	-	Returning from EFI Application from Boot Option
+56	5	0x80000006	-	-
+57	4	0x80000003	6e81a3b80021ed4b84132d032f2226256273214065c9640a152473e00bf954a0	\EFI\Microsoft\Boot\Bootmgfw.efi
+58	1	0x80000007	-	Entering ROM Based Setup
+59	4	0x80000007	-	Returning from EFI Application from Boot Option
+60	1	0x80000007	-	Entering ROM Based Setup
+61	4	0x80000007	-	Returning from EFI Application from Boot Option
+62	1	0x80000007	-	Entering ROM Based Setup
+63	4	0x80000007	-	Returning from EFI Application from Boot Option
+64	1	0x80000007	-	Entering ROM Based Setup
+65	4	0x80000007	-	Returning from EFI Application from Boot Option
+66	1	0x80000007	-	Entering ROM Based Setup
+67	4	0x80000007	-	Returning from EFI Application from Boot Option
+68	5	0x80000006	-	-
+69	4	0x80000003	6e81a3b80021ed4b84132d032f2226256273214065c9640a152473e00bf954a0	\EFI\Microsoft\Boot\bootmgfw.efi
+70	1	0x80000007	-	Entering ROM Based Setup
+71	4	0x80000007	-	Returning from EFI Application from Boot Option
+72	5	0x80000006	-	-
+73	7	0x800000e0	-	-
+74	4	0x80000003	f4166948f7adafa71e45c7ca5d30d97f78f382ecf1e3c8e4767b1ec1770cd52f	\EFI\BOOT\BOOTX64.EFI
+75	14	0xd	-	-
+76	14	0xd	-	-
+77	7	0x800000e0	-	-
+78	14	0xd	-	-
+79	7	0x800000e0	-	-
+80	4	0x80000003	27cec7c509fd73bc7f41e69a3bd16fec4a90828e082f00daee33c5d0478e8bbb	\EFI\BOOT\grubx64.efi
+81	9	0xd	-	-
+82	9	0xd	-	-
+83	9	0xd	-	-
+84	9	0xd	-	-
+85	8	0xd	-	-
+86	8	0xd	-	-
+87	8	0xd	-	-
+88	9	0xd	-	-
+89	8	0xd	-	-
+90	8	0xd	-	-
+91	9	0xd	-	-
+92	8	0xd	-	-
+93	8	0xd	-	-
+94	8	0xd	-	-
+95	8	0xd	-	-
+96	8	0xd	-	-
+97	8	0xd	-	-
+98	9	0xd	-	-
+99	4	0x80000003	-	-
+100	8	0xd	-	-
+101	8	0xd	-	-
+102	9	0xd	-	-
+103	9	0x6	-	-
+104	9	0x6	-	-
+105	5	0x80000007	-	Exit Boot Services Invocation
+106	5	0x80000007	-	Exit Boot Services Returned with Success

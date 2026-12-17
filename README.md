@@ -1,6 +1,6 @@
 # Laptop UEFI Rescue
 
-**[Русская версия](README.ru.md)** · [Build the USB](USB.md) · [Save your projects](BACKUP.md) · [The full repair story](CASE.md)
+**[Русская версия](README.ru.md)** · [Build the USB](USB.md) · [Save your projects](BACKUP.md) · [The full repair story](CASE.md) · [Errors and logs](evidence/README.md)
 
 Windows disappeared after the first reboot. The laptop kept opening BIOS. A Linux USB still worked. We spent a night troubleshooting an MSI Raider GE78 HX and finally reached the Windows 11 desktop. This repository documents the wrong turns as well as the result.
 
